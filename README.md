@@ -10,7 +10,22 @@ Specialist Customer Care professional at Barclays with a First-Class Honours deg
 
 ---
 
-### Latest Release: Agent Troops — Secure Agent Teams for Claude Code
+### Latest Release: Claude Model Router — Does Delegating to Cheaper Models Save Money?
+
+<table>
+  <tr>
+    <th width="45%" align="left">Opus vs Haiku Subagents, Measured over Nearly 800 Runs</th>
+    <th width="55%" align="left">Tech Stack</th>
+  </tr>
+  <tr>
+    <td width="45%"><img src="screenshots/claude-model-router.png" width="100%" /></td>
+    <td width="55%"><b>Core:</b> Claude Code (skills, subagents, headless runs), Python (stdlib-only transcript checker)<br><b>Method:</b> Real open-source codebases, hidden tests, blind scoring, rules fixed before each run, cost split per model<br><b>Results:</b> On big reviews, Opus with Haiku helpers found more real errors than Opus alone for less than half the cost. On coding, Haiku plus one Opus review cost 61% less than Opus alone<br>A skill that picks the cheapest setup that still does the job, and a checker that reads Claude Code's own transcripts to prove which model actually ran. Five rounds of tests, several shaped by Reddit feedback.<br><br><img src="https://img.shields.io/github/stars/Manuele-T/claude-model-router?style=social" /><br><br><a href="https://github.com/Manuele-T/claude-model-router"><b>View Repository →</b></a></td>
+  </tr>
+</table>
+
+---
+
+### Featured: Agent Troops — Secure Agent Teams for Claude Code
 
 <table>
   <tr>
